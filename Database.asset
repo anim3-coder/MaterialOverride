@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e083d70117e4f7941af0e802965d51a2, type: 3}
+  m_Name: Database
+  m_EditorClassIdentifier: MaterialOverride::MaterialOverrideDatabase
+  rules:
+  - source: {fileID: 2100000, guid: 1af913fa926c45e4ba2b24ee1a1cc1c0, type: 2}
+    androidOverride: {fileID: 2100000, guid: 5f517a57fa1345241a5e83346163c297, type: 2}
+    iosOverride: {fileID: 0}
+    otherOverride: {fileID: 0}
+    useProfile: 1
+    disableNormalMap: 1
+    disableMetallicMap: 1
+    disableOcclusionMap: 1
+    disableParallaxMap: 1
+    disableDetailMap: 1
+    disableSpecularHighlights: 1
+    disableEnvironmentReflections: 1
+  - source: {fileID: 2100000, guid: 8bee60c0e5b461a4695b2ad2d2d9c46d, type: 2}
+    androidOverride: {fileID: 2100000, guid: 5f517a57fa1345241a5e83346163c297, type: 2}
+    iosOverride: {fileID: 0}
+    otherOverride: {fileID: 0}
+    useProfile: 1
+    disableNormalMap: 1
+    disableMetallicMap: 1
+    disableOcclusionMap: 1
+    disableParallaxMap: 1
+    disableDetailMap: 1
+    disableSpecularHighlights: 1
+    disableEnvironmentReflections: 1
+  - source: {fileID: 2100000, guid: 7bfff6b1b623eb247ade92c214c43700, type: 2}
+    androidOverride: {fileID: 2100000, guid: 5f517a57fa1345241a5e83346163c297, type: 2}
+    iosOverride: {fileID: 0}
+    otherOverride: {fileID: 0}
+    useProfile: 1
+    disableNormalMap: 1
+    disableMetallicMap: 1
+    disableOcclusionMap: 1
+    disableParallaxMap: 1
+    disableDetailMap: 1
+    disableSpecularHighlights: 1
+    disableEnvironmentReflections: 1
+  - source: {fileID: 2100000, guid: a347981679b46e64f91cc03bc2320257, type: 2}
+    androidOverride: {fileID: 2100000, guid: 5f517a57fa1345241a5e83346163c297, type: 2}
+    iosOverride: {fileID: 0}
+    otherOverride: {fileID: 0}
+    useProfile: 1
+    disableNormalMap: 1
+    disableMetallicMap: 1
+    disableOcclusionMap: 1
+    disableParallaxMap: 1
+    disableDetailMap: 1
+    disableSpecularHighlights: 1
+    disableEnvironmentReflections: 1
+  - source: {fileID: 2100000, guid: c767777a0c12431429943ea298cebca8, type: 2}
+    androidOverride: {fileID: 2100000, guid: 5f517a57fa1345241a5e83346163c297, type: 2}
+    iosOverride: {fileID: 0}
+    otherOverride: {fileID: 0}
+    useProfile: 1
+    disableNormalMap: 1
+    disableMetallicMap: 1
+    disableOcclusionMap: 1
+    disableParallaxMap: 1
+    disableDetailMap: 1
+    disableSpecularHighlights: 1
+    disableEnvironmentReflections: 1
+  - source: {fileID: 2100000, guid: a98d97a8c79b98a44a911812fbcee322, type: 2}
+    androidOverride: {fileID: 2100000, guid: 5f517a57fa1345241a5e83346163c297, type: 2}
+    iosOverride: {fileID: 0}
+    otherOverride: {fileID: 0}
+    useProfile: 1
+    disableNormalMap: 1
+    disableMetallicMap: 1
+    disableOcclusionMap: 1
+    disableParallaxMap: 1
+    disableDetailMap: 1
+    disableSpecularHighlights: 1
+    disableEnvironmentReflections: 1
